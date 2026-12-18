@@ -1,0 +1,49 @@
+{
+  "name": "@vmundhra/create-nodejs-app",
+  "version": "1.0.0",
+  "description": "A CLI to quickly scaffold production-ready Node.js applications using an Express and TypeScript starter template.",
+  "keywords": [
+    "nodejs",
+    "cli",
+    "typescript",
+    "project-generator",
+    "scaffolding",
+    "boilerplate",
+    "starter-template",
+    "express",
+    "mongodb"
+  ],
+  "homepage": "https://github.com/vmundhra/create-nodejs-app#readme",
+  "bugs": {
+    "url": "https://github.com/vmundhra/create-nodejs-app/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vmundhra/create-nodejs-app.git"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Vishal Mundhra",
+    "url": "https://github.com/vmundhra"
+  },
+  "type": "module",
+  "bin": {
+    "create-nodejs-app": "./bin/create-nodejs-app.js",
+    "cna": "./bin/create-nodejs-app.js"
+  },
+  "files": [
+    "bin",
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}

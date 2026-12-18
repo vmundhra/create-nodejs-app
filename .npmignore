@@ -1,0 +1,34 @@
+
+# Source files
+src/
+tsconfig.json
+
+# Development dependencies and configuration
+.eslintrc*
+eslint.config.*
+.prettierrc*
+.prettierignore
+.editorconfig
+
+# Tests
+test/
+tests/
+__tests__/
+*.test.*
+*.spec.*
+
+# Git and IDE files
+.git/
+.github/
+.gitignore
+.vscode/
+.idea/
+
+# Documentation and development files
+CONTRIBUTING.md
+CODE_OF_CONDUCT.md
+CHANGELOG.md
+
+# Environment files
+.env
+.env.*
